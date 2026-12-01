@@ -100,18 +100,18 @@ def _painel(conf):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>jev-gw — painel</title><meta http-equiv="refresh" content="5">
 <style>
- body{{margin:0;background:#0c0c10;color:#e9e9ee;font:15px/1.6 system-ui,sans-serif}}
+ body{{margin:0;background:#0a0a14;color:#e8e6e0;font:15px/1.6 system-ui,sans-serif}}
  .w{{max-width:920px;margin:0 auto;padding:28px 20px}}
- h1{{font-size:1.4rem;margin:0 0 4px}} .m{{color:#9a9aa6}}
+ h1{{font-size:1.4rem;margin:0 0 4px}} .m{{color:#9a97a8}}
  .g{{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}}
- .c{{background:#16161e;border:1px solid #272730;border-radius:12px;padding:14px}}
- .c b{{display:block;font-size:1.5rem;color:#E2A23B;font-weight:600}}
- .bar{{height:8px;background:#272730;border-radius:99px;overflow:hidden;margin-top:8px}}
- .bar i{{display:block;height:100%;background:#E2A23B;width:{pct:.1f}%}}
+ .c{{background:#1a1a2e;border:1px solid #26263a;border-radius:12px;padding:14px}}
+ .c b{{display:block;font-size:1.5rem;color:#6C67BD;font-weight:600}}
+ .bar{{height:8px;background:#26263a;border-radius:99px;overflow:hidden;margin-top:8px}}
+ .bar i{{display:block;height:100%;background:#6C67BD;width:{pct:.1f}%}}
  table{{width:100%;border-collapse:collapse;font-size:.88rem}}
  td,th{{text-align:left;padding:7px 8px;border-bottom:1px solid #1e1e26}}
  .review{{color:#f0a06a}} .suggest{{color:#7fd18a}}
- code{{background:#16161e;padding:2px 6px;border-radius:6px}}
+ code{{background:#1a1a2e;padding:2px 6px;border-radius:6px}}
 </style></head><body><div class="w">
 <h1>jev-gw <span class="m">· painel</span></h1>
 <p class="m">{s['motivo']} Provedor: {s['provedor']}. Atualiza sozinho a cada 5 s.</p>

@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![jev-gw](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![jev-gw](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jev-gw/guia/en/)
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-jev-gw/guia/en/**
 
 A single entry point for every system request to [Jev](https://docs.typesafe.ai/introduction):
 validates the request, enforces a **daily spending limit**, uses **cache**, applies the **abstention
@@ -68,7 +68,7 @@ no dependencies).
 ## Install
 
 ```bash
-git clone https://github.com/linnoff88-dev/jev-gw.git
+git clone https://github.com/linnoff88-dev/arckhe-jev-gw.git
 cd jev-gw
 python3 -m unittest discover -s testes     # 23 tests, none use credits
 ```
@@ -125,7 +125,7 @@ Full list in [ARQUITETURA.md, section 6](ARQUITETURA.md#6-o-que-este-gateway-nê
 
 - [Jev Decision Lab](https://github.com/linnoff88-dev/jev) — the lab: 20 cases, 17 packages,
   experiments, and metrics. The Jev client used here (vendored) comes from there.
-- [Jev & Laya Course](https://linnoff88-dev.github.io/arckhe-/) — structured decisions in practice.
+- [Jev & Laya Course](https://linnoff88-dev.github.io/arckhe-jev-gw/arckhe-/) — structured decisions in practice.
 - [Jev Collection at Eventos ARCKHÉ](https://eventos.ARCKHÉ.pro/jev/).
 
 ## License
