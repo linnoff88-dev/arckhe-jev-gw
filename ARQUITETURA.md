@@ -183,10 +183,10 @@ Dito de forma explícita, porque a palavra "gateway" é usada para muita coisa:
 
 ## 7. Onde ficam os dados
 
-`~/.jev-gw/` por padrêo (`JEV_GW_DADOS` muda):
+`~/.arckhe-jev-gw/` por padrêo (`JEV_GW_DADOS` muda):
 
 ```
-~/.jev-gw/
+~/.arckhe-jev-gw/
 ├── registro-2026-09-22.jsonl    uma linha por chamada, do dia
 └── cache/
     └── <sha256 do pedido>.json  resposta guardada
