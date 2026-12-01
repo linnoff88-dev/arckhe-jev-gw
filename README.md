@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![jev-gw](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jev-gw/guia/)
+[![jev-gw](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jev-gw/guia/index.html)
 
 ## 📖 Guia de uso
 
