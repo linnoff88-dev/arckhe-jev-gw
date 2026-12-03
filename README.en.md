@@ -126,7 +126,7 @@ Full list in [ARQUITETURA.md, section 6](ARQUITETURA.md#6-o-que-este-gateway-nê
 - [Jev Decision Lab](https://github.com/linnoff88-dev/jev) — the lab: 20 cases, 17 packages,
   experiments, and metrics. The Jev client used here (vendored) comes from there.
 - [Jev & Laya Course](https://linnoff88-dev.github.io/arckhe-jev-gw/arckhe-/) — structured decisions in practice.
-- [Jev Collection at Eventos ARCKHÉ](https://eventos.ARCKHÉ AI/jev/).
+- [Jev Collection at Eventos ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/).
 
 ## License
 
