@@ -123,10 +123,10 @@ Lista completa em [ARQUITETURA.md, seção 6](ARQUITETURA.md#6-o-que-este-gatewa
 
 ## Relacionados
 
-- [Jev Decision Lab](https://github.com/linnoff88-dev/jev) — o laboratório: 20 casos, 17 pacotes,
+- [Jev Decision Lab](https://github.com/linnoff88-dev/arckhe-jev) — o laboratório: 20 casos, 17 pacotes,
   experimentos e métricas. É de lá que vem o cliente Jev usado aqui (vendorizado).
-- [Curso Jev & Laya](https://linnoff88-dev.github.io/arckhe-jev-gw/jev-curso/) — decisões estruturadas na prática.
-- [Acervo Jev no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jev-gw/jev/).
+- [Curso Jev & Laya](https://linnoff88-dev.github.io/arckhe-jev-gw/) — decisões estruturadas na prática.
+- [Acervo Jev no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jev-gw/).
 
 ## Licença
 
